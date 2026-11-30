@@ -24,8 +24,8 @@ My work spans AI evaluation, software engineering, and full-stack development �
 
 | Where | Role / Focus | What |
 |---|---|---|
-| **Handshake AI** · Remote | AI Coding Task Author | Developed realistic software engineering tasks to evaluate AI coding agents. Authored technical problem statements, reference implementations, and automated test cases. Reviewed AI-generated code for correctness, quality, and engineering best practices. |
-| **Alignerr** · Remote | CFD Engineer – AI Task Designer | Designed Computational Fluid Dynamics (CFD) evaluation tasks focused on engineering reasoning. Created technical problem statements and reference solutions, and evaluated AI-generated responses for technical accuracy. |
+| **Handshake AI**  | AI Coding Task Author | Developed realistic software engineering tasks to evaluate AI coding agents. Authored technical problem statements, reference implementations, and automated test cases. Reviewed AI-generated code for correctness, quality, and engineering best practices. |
+| **Alignerr** | CFD Engineer – AI Task Designer | Designed Computational Fluid Dynamics (CFD) evaluation tasks focused on engineering reasoning. Created technical problem statements and reference solutions, and evaluated AI-generated responses for technical accuracy. |
 | **Softwarelance**(Remote) · Internship | Frontend Developer | Built responsive and user-friendly web interfaces using React.js, JavaScript, HTML, and CSS. Developed reusable components, improved UI performance, and ensured cross-browser compatibility. |
 | **Surge Lion Media**(Hybrid) · Internship | Web Developer | Developed and maintained business and e-commerce websites using React.js, JavaScript, Tailwind CSS, and Shopify Liquid. Worked on responsive layouts, product pages, and custom website functionality. |
 | **Walmart Global Tech India**(virtual) | Advanced Software Engineering Job Simulation | Completed practical software engineering tasks simulating real-world engineering workflows, including software architecture, development, problem-solving, and technical decision-making. |
