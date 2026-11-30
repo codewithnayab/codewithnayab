@@ -65,6 +65,12 @@ My work in AI evaluation focuses on turning real-world software engineering and 
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=codewithnayab&limit=5&theme=shades-of-purple&combine_all_yearly_contributions=true)
+https://github.com/codewithnayab/Incident-engineer
+<br/>
+https://github.com/codewithnayab/PULSE-PROTOCOL-Reactor-Rush
+<br/>
+https://github.com/codewithnayab/Agentic-workspace-saas
+
 
 ---
 [![](https://visitcount.itsvg.in/api?id=codewithnayab&icon=9&color=6)](https://visitcount.itsvg.in)
