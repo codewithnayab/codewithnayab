@@ -77,3 +77,18 @@ https://github.com/codewithnayab/Agentic-workspace-saas
 [![](https://visitcount.itsvg.in/api?id=codewithnayab&icon=9&color=6)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+## 📫 Contact & Engagements
+
+- ✉️ **Email:** [ncode0861@gmail.com](mailto:your.email@example.com)
+- 🔗 **LinkedIn:** [Md Nayab Akhtar](https://linkedin.com/in/codewithnayab)
+- 💻 **GitHub:** [codewithnayab](https://github.com/codewithnayab)
+- 🤝 **Focus areas:** AI evaluation, agentic debugging, full-stack web dev (MERN), and custom Shopify themes
+- 🚀 **Platforms & experience:** Handshake Ai ·Alignerr · Surge Lion Media · Softwarelance
+
+**Open to remote roles and projects in:**
+
+- AI evaluation, benchmark task authoring, and LLM agent reliability
+- Full-stack web development (React, Node.js, Express, MongoDB)
+- Custom Shopify theme development and Liquid engineering
